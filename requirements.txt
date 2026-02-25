@@ -1,0 +1,9 @@
+openai
+pymupdf
+chromadb
+numpy
+tinydb
+tqdm
+transformers
+torch
+scikit-learn
